@@ -1,0 +1,27 @@
+Here's the full list, interview-ready:
+
+1)git init — Initializes a new local Git repository by creating a hidden .git directory; turns a normal folder into one Git can track.
+
+2)git add . — Stages all new, modified, and deleted files in the current directory for the next commit (moves them to the "staging area").
+
+3)git commit -m "message" — Records the staged changes as a permanent snapshot in the repository's history, along with a descriptive message.
+
+4)git remote add origin <url> — Links the local repository to a remote repository (e.g., on GitHub) and labels that connection origin.
+
+5)git remote -v — Lists all configured remotes along with their fetch/push URLs, used to verify the remote is set up correctly.
+
+6)git remote remove origin / git remote set-url origin <url> — Removes or updates an existing remote connection, typically used to fix a misconfigured origin.
+
+7)git push -u origin master — Uploads local commits to the remote repository's master branch; the -u flag sets up tracking so future git push/git pull don't need the branch specified.
+
+git push --set-upstream origin master — Same as above; explicitly sets the upstream tracking branch when Git reports "no upstream branch" on push.
+
+8)git checkout <branch> — Switches the working directory to an existing branch.
+
+9)git checkout -b <branch> — Creates a new branch and switches to it in one step.
+
+10)git checkout -- <file> — Discards uncommitted local changes to a file, restoring it to its last committed state.
+
+11)git clone <url> — Downloads a complete copy of a remote repository (all files, branches, and history) into a new local folder, automatically configuring origin.
+
+Interview tip: if asked to differentiate git init vs git clone — init creates a brand-new empty repo locally, while clone copies an existing remote repo and sets up the remote link automatically.
